@@ -1,0 +1,458 @@
+[
+  {
+    "case_id": "001",
+    "input": "小林今年21岁，是程序员。",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "age": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "job": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "name",
+        "age",
+        "job"
+      ],
+      "additionalProperties": false
+    },
+    "expected_output": {
+      "name": "小林",
+      "age": 21,
+      "job": "程序员"
+    }
+  },
+  {
+    "case_id": "002",
+    "input": "小宁 30 岁，职业：教师。",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "age": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "job": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "name",
+        "age",
+        "job"
+      ],
+      "additionalProperties": false
+    },
+    "expected_output": {
+      "name": "小宁",
+      "age": 30,
+      "job": "教师"
+    }
+  },
+  {
+    "case_id": "003",
+    "input": "小乔没有透露年龄，是编辑。",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "age": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "job": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "name",
+        "age",
+        "job"
+      ],
+      "additionalProperties": false
+    },
+    "expected_output": {
+      "name": "小乔",
+      "age": null,
+      "job": "编辑"
+    }
+  },
+  {
+    "case_id": "004",
+    "input": "小谷出生不久，登记为0岁。",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "age": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "job": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "name",
+        "age",
+        "job"
+      ],
+      "additionalProperties": false
+    },
+    "expected_output": {
+      "name": "小谷",
+      "age": 0,
+      "job": null
+    }
+  },
+  {
+    "case_id": "005",
+    "input": "小岑（54岁），职业：司机。",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "age": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "job": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "name",
+        "age",
+        "job"
+      ],
+      "additionalProperties": false
+    },
+    "expected_output": {
+      "name": "小岑",
+      "age": 54,
+      "job": "司机"
+    }
+  },
+  {
+    "case_id": "006",
+    "input": "在周三的虚构访谈中，小陆介绍了自己。小陆26岁，职业：工程师。",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "age": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "job": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "name",
+        "age",
+        "job"
+      ],
+      "additionalProperties": false
+    },
+    "expected_output": {
+      "name": "小陆",
+      "age": 26,
+      "job": "工程师"
+    }
+  },
+  {
+    "case_id": "007",
+    "input": "小舟19岁，是实习生！",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "age": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "job": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "name",
+        "age",
+        "job"
+      ],
+      "additionalProperties": false
+    },
+    "expected_output": {
+      "name": "小舟",
+      "age": 19,
+      "job": "实习生"
+    }
+  },
+  {
+    "case_id": "008",
+    "input": "小苗33岁；职业：翻译。",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "age": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "job": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "name",
+        "age",
+        "job"
+      ],
+      "additionalProperties": false
+    },
+    "expected_output": {
+      "name": "小苗",
+      "age": 33,
+      "job": "翻译"
+    }
+  },
+  {
+    "case_id": "009",
+    "input": "画展的参与者小墨，28岁，是插画师。",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "age": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "job": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "name",
+        "age",
+        "job"
+      ],
+      "additionalProperties": false
+    },
+    "expected_output": {
+      "name": "小墨",
+      "age": 28,
+      "job": "插画师"
+    }
+  },
+  {
+    "case_id": "010",
+    "input": "登记表只写了小陶。",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "age": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "job": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "name",
+        "age",
+        "job"
+      ],
+      "additionalProperties": false
+    },
+    "expected_output": {
+      "name": "小陶",
+      "age": null,
+      "job": null
+    }
+  },
+  {
+    "case_id": "011",
+    "input": "小竹41岁，职业：糕点师。",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "age": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "job": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "name",
+        "age",
+        "job"
+      ],
+      "additionalProperties": false
+    },
+    "expected_output": {
+      "name": "小竹",
+      "age": 41,
+      "job": "糕点师"
+    }
+  },
+  {
+    "case_id": "012",
+    "input": "小黎18岁，是学生。",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "age": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "job": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "name",
+        "age",
+        "job"
+      ],
+      "additionalProperties": false
+    },
+    "expected_output": {
+      "name": "小黎",
+      "age": 18,
+      "job": "学生"
+    }
+  }
+]

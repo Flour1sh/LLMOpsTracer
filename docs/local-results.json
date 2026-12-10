@@ -1,0 +1,1162 @@
+[
+  {
+    "id": "6894e6d7639f4799895641fa2196ff4a",
+    "user_id": 1,
+    "provider": "local",
+    "request": {
+      "model_id": "qwen-local",
+      "prompt": "请用一句话介绍月球。",
+      "rendered_prompt": "请用中文回答以下问题。\n请用一句话介绍月球。",
+      "task_type": "qa",
+      "temperature": 0,
+      "max_new_tokens": 48,
+      "schema": null,
+      "expected_output": null,
+      "dataset_id": null,
+      "case_id": null,
+      "batch_id": null,
+      "parent_trace_id": null
+    },
+    "started_at": "2026-12-10T03:25:56.523+00:00",
+    "finished_at": "2026-12-10T03:26:12.161+00:00",
+    "latency_ms": 15638.931199995568,
+    "rss_before_mb": 37.453125,
+    "rss_after_mb": 2244.8203125,
+    "rss_peak_mb": 3048.48828125,
+    "cpu_percent": 145.4,
+    "call_status": "success",
+    "result": {
+      "text": "月球是地球的卫星，位于太阳系中，距离地球约384,400公里。",
+      "model_id": "qwen-local",
+      "input_tokens": 43,
+      "output_tokens": 25,
+      "finish_reason": "stop",
+      "ttft_ms": 13094.120499998098,
+      "usage_source": "tokenizer",
+      "cold_start": true
+    },
+    "validation": {
+      "raw_json_valid": null,
+      "extracted_json_valid": null,
+      "schema_valid": null,
+      "normalized_json": null,
+      "content_match": null,
+      "error_type": null,
+      "errors": []
+    },
+    "error_type": null,
+    "error_detail": "",
+    "charged_tokens": 68,
+    "charge_source": "tokenizer",
+    "model_snapshot": {
+      "id": "qwen-local",
+      "provider": "local",
+      "model_name": "Qwen2.5-0.5B-Instruct",
+      "path": "models/Qwen2.5-0.5B-Instruct"
+    }
+  },
+  {
+    "id": "2de2bebac1b14f779d89d06e49bb3d42",
+    "user_id": 1,
+    "provider": "local",
+    "request": {
+      "model_id": "qwen-local",
+      "prompt": "小林今年21岁，是程序员。",
+      "rendered_prompt": "按此 JSON Schema 抽取信息，仅返回 JSON。缺失值用 null。\n{\"type\": \"object\", \"properties\": {\"name\": {\"type\": [\"string\", \"null\"]}, \"age\": {\"type\": [\"integer\", \"null\"]}, \"job\": {\"type\": [\"string\", \"null\"]}}, \"required\": [\"name\", \"age\", \"job\"], \"additionalProperties\": false}\n原文：小林今年21岁，是程序员。",
+      "task_type": "extraction",
+      "temperature": 0,
+      "max_new_tokens": 80,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "age": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "job": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "name",
+          "age",
+          "job"
+        ],
+        "additionalProperties": false
+      },
+      "expected_output": {
+        "name": "小林",
+        "age": 21,
+        "job": "程序员"
+      },
+      "dataset_id": "131bc2a920535fce479a",
+      "case_id": "001",
+      "batch_id": "0205cff7b3c84304964e1ad4de5ae67c",
+      "parent_trace_id": null
+    },
+    "started_at": "2026-12-10T03:26:12.232+00:00",
+    "finished_at": "2026-12-10T03:26:16.010+00:00",
+    "latency_ms": 3778.9477999904193,
+    "rss_before_mb": 2244.90234375,
+    "rss_after_mb": 2247.82421875,
+    "rss_peak_mb": 2252.25390625,
+    "cpu_percent": 389.3,
+    "call_status": "success",
+    "result": {
+      "text": "```json\n{\n  \"name\": \"小林\",\n  \"age\": 21,\n  \"job\": null\n}\n```",
+      "model_id": "qwen-local",
+      "input_tokens": 125,
+      "output_tokens": 29,
+      "finish_reason": "stop",
+      "ttft_ms": 746.3781000114977,
+      "usage_source": "tokenizer",
+      "cold_start": false
+    },
+    "validation": {
+      "raw_json_valid": false,
+      "extracted_json_valid": true,
+      "schema_valid": true,
+      "normalized_json": {
+        "name": "小林",
+        "age": 21,
+        "job": null
+      },
+      "content_match": false,
+      "error_type": null,
+      "errors": []
+    },
+    "error_type": null,
+    "error_detail": "",
+    "charged_tokens": 154,
+    "charge_source": "tokenizer",
+    "model_snapshot": {
+      "id": "qwen-local",
+      "provider": "local",
+      "model_name": "Qwen2.5-0.5B-Instruct",
+      "path": "models/Qwen2.5-0.5B-Instruct"
+    }
+  },
+  {
+    "id": "18324a4b3b814014bc1c6256b6d67b8d",
+    "user_id": 1,
+    "provider": "local",
+    "request": {
+      "model_id": "qwen-local",
+      "prompt": "小宁 30 岁，职业：教师。",
+      "rendered_prompt": "按此 JSON Schema 抽取信息，仅返回 JSON。缺失值用 null。\n{\"type\": \"object\", \"properties\": {\"name\": {\"type\": [\"string\", \"null\"]}, \"age\": {\"type\": [\"integer\", \"null\"]}, \"job\": {\"type\": [\"string\", \"null\"]}}, \"required\": [\"name\", \"age\", \"job\"], \"additionalProperties\": false}\n原文：小宁 30 岁，职业：教师。",
+      "task_type": "extraction",
+      "temperature": 0,
+      "max_new_tokens": 80,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "age": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "job": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "name",
+          "age",
+          "job"
+        ],
+        "additionalProperties": false
+      },
+      "expected_output": {
+        "name": "小宁",
+        "age": 30,
+        "job": "教师"
+      },
+      "dataset_id": "131bc2a920535fce479a",
+      "case_id": "002",
+      "batch_id": "0205cff7b3c84304964e1ad4de5ae67c",
+      "parent_trace_id": null
+    },
+    "started_at": "2026-12-10T03:26:16.074+00:00",
+    "finished_at": "2026-12-10T03:26:19.982+00:00",
+    "latency_ms": 3907.9066999838687,
+    "rss_before_mb": 2247.8515625,
+    "rss_after_mb": 2246.71484375,
+    "rss_peak_mb": 2252.4453125,
+    "cpu_percent": 374.4,
+    "call_status": "success",
+    "result": {
+      "text": "```json\n{\n  \"name\": \"小宁\",\n  \"age\": 30,\n  \"job\": null\n}\n```",
+      "model_id": "qwen-local",
+      "input_tokens": 128,
+      "output_tokens": 29,
+      "finish_reason": "stop",
+      "ttft_ms": 752.7528000064194,
+      "usage_source": "tokenizer",
+      "cold_start": false
+    },
+    "validation": {
+      "raw_json_valid": false,
+      "extracted_json_valid": true,
+      "schema_valid": true,
+      "normalized_json": {
+        "name": "小宁",
+        "age": 30,
+        "job": null
+      },
+      "content_match": false,
+      "error_type": null,
+      "errors": []
+    },
+    "error_type": null,
+    "error_detail": "",
+    "charged_tokens": 157,
+    "charge_source": "tokenizer",
+    "model_snapshot": {
+      "id": "qwen-local",
+      "provider": "local",
+      "model_name": "Qwen2.5-0.5B-Instruct",
+      "path": "models/Qwen2.5-0.5B-Instruct"
+    }
+  },
+  {
+    "id": "b3aac851c0784ccd9c9e8d92b79261eb",
+    "user_id": 1,
+    "provider": "local",
+    "request": {
+      "model_id": "qwen-local",
+      "prompt": "小乔没有透露年龄，是编辑。",
+      "rendered_prompt": "按此 JSON Schema 抽取信息，仅返回 JSON。缺失值用 null。\n{\"type\": \"object\", \"properties\": {\"name\": {\"type\": [\"string\", \"null\"]}, \"age\": {\"type\": [\"integer\", \"null\"]}, \"job\": {\"type\": [\"string\", \"null\"]}}, \"required\": [\"name\", \"age\", \"job\"], \"additionalProperties\": false}\n原文：小乔没有透露年龄，是编辑。",
+      "task_type": "extraction",
+      "temperature": 0,
+      "max_new_tokens": 80,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "age": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "job": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "name",
+          "age",
+          "job"
+        ],
+        "additionalProperties": false
+      },
+      "expected_output": {
+        "name": "小乔",
+        "age": null,
+        "job": "编辑"
+      },
+      "dataset_id": "131bc2a920535fce479a",
+      "case_id": "003",
+      "batch_id": "0205cff7b3c84304964e1ad4de5ae67c",
+      "parent_trace_id": null
+    },
+    "started_at": "2026-12-10T03:26:20.054+00:00",
+    "finished_at": "2026-12-10T03:26:23.286+00:00",
+    "latency_ms": 3231.9498999859206,
+    "rss_before_mb": 2246.703125,
+    "rss_after_mb": 2246.6328125,
+    "rss_peak_mb": 2252.23046875,
+    "cpu_percent": 387.3,
+    "call_status": "success",
+    "result": {
+      "text": "```json\n{\n  \"name\": null,\n  \"age\": null,\n  \"job\": null\n}\n```",
+      "model_id": "qwen-local",
+      "input_tokens": 124,
+      "output_tokens": 25,
+      "finish_reason": "stop",
+      "ttft_ms": 695.2175000042189,
+      "usage_source": "tokenizer",
+      "cold_start": false
+    },
+    "validation": {
+      "raw_json_valid": false,
+      "extracted_json_valid": true,
+      "schema_valid": true,
+      "normalized_json": {
+        "name": null,
+        "age": null,
+        "job": null
+      },
+      "content_match": false,
+      "error_type": null,
+      "errors": []
+    },
+    "error_type": null,
+    "error_detail": "",
+    "charged_tokens": 149,
+    "charge_source": "tokenizer",
+    "model_snapshot": {
+      "id": "qwen-local",
+      "provider": "local",
+      "model_name": "Qwen2.5-0.5B-Instruct",
+      "path": "models/Qwen2.5-0.5B-Instruct"
+    }
+  },
+  {
+    "id": "153078436a79483ebf66048cbc038056",
+    "user_id": 1,
+    "provider": "local",
+    "request": {
+      "model_id": "qwen-local",
+      "prompt": "小谷出生不久，登记为0岁。",
+      "rendered_prompt": "按此 JSON Schema 抽取信息，仅返回 JSON。缺失值用 null。\n{\"type\": \"object\", \"properties\": {\"name\": {\"type\": [\"string\", \"null\"]}, \"age\": {\"type\": [\"integer\", \"null\"]}, \"job\": {\"type\": [\"string\", \"null\"]}}, \"required\": [\"name\", \"age\", \"job\"], \"additionalProperties\": false}\n原文：小谷出生不久，登记为0岁。",
+      "task_type": "extraction",
+      "temperature": 0,
+      "max_new_tokens": 80,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "age": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "job": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "name",
+          "age",
+          "job"
+        ],
+        "additionalProperties": false
+      },
+      "expected_output": {
+        "name": "小谷",
+        "age": 0,
+        "job": null
+      },
+      "dataset_id": "131bc2a920535fce479a",
+      "case_id": "004",
+      "batch_id": "0205cff7b3c84304964e1ad4de5ae67c",
+      "parent_trace_id": null
+    },
+    "started_at": "2026-12-10T03:26:23.361+00:00",
+    "finished_at": "2026-12-10T03:26:26.565+00:00",
+    "latency_ms": 3203.6108000029344,
+    "rss_before_mb": 2246.609375,
+    "rss_after_mb": 2246.4921875,
+    "rss_peak_mb": 2252.703125,
+    "cpu_percent": 388.8,
+    "call_status": "success",
+    "result": {
+      "text": "```json\n{\n  \"name\": \"\",\n  \"age\": 0,\n  \"job\": \"\"\n}\n```",
+      "model_id": "qwen-local",
+      "input_tokens": 125,
+      "output_tokens": 24,
+      "finish_reason": "stop",
+      "ttft_ms": 721.0147999867331,
+      "usage_source": "tokenizer",
+      "cold_start": false
+    },
+    "validation": {
+      "raw_json_valid": false,
+      "extracted_json_valid": true,
+      "schema_valid": true,
+      "normalized_json": {
+        "name": "",
+        "age": 0,
+        "job": ""
+      },
+      "content_match": false,
+      "error_type": null,
+      "errors": []
+    },
+    "error_type": null,
+    "error_detail": "",
+    "charged_tokens": 149,
+    "charge_source": "tokenizer",
+    "model_snapshot": {
+      "id": "qwen-local",
+      "provider": "local",
+      "model_name": "Qwen2.5-0.5B-Instruct",
+      "path": "models/Qwen2.5-0.5B-Instruct"
+    }
+  },
+  {
+    "id": "5d914f23d13a419e9cb79d73089f0e29",
+    "user_id": 1,
+    "provider": "local",
+    "request": {
+      "model_id": "qwen-local",
+      "prompt": "小岑（54岁），职业：司机。",
+      "rendered_prompt": "按此 JSON Schema 抽取信息，仅返回 JSON。缺失值用 null。\n{\"type\": \"object\", \"properties\": {\"name\": {\"type\": [\"string\", \"null\"]}, \"age\": {\"type\": [\"integer\", \"null\"]}, \"job\": {\"type\": [\"string\", \"null\"]}}, \"required\": [\"name\", \"age\", \"job\"], \"additionalProperties\": false}\n原文：小岑（54岁），职业：司机。",
+      "task_type": "extraction",
+      "temperature": 0,
+      "max_new_tokens": 80,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "age": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "job": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "name",
+          "age",
+          "job"
+        ],
+        "additionalProperties": false
+      },
+      "expected_output": {
+        "name": "小岑",
+        "age": 54,
+        "job": "司机"
+      },
+      "dataset_id": "131bc2a920535fce479a",
+      "case_id": "005",
+      "batch_id": "0205cff7b3c84304964e1ad4de5ae67c",
+      "parent_trace_id": null
+    },
+    "started_at": "2026-12-10T03:26:26.636+00:00",
+    "finished_at": "2026-12-10T03:26:30.289+00:00",
+    "latency_ms": 3653.519299987238,
+    "rss_before_mb": 2246.4765625,
+    "rss_after_mb": 2247.05078125,
+    "rss_peak_mb": 2252.60546875,
+    "cpu_percent": 380.7,
+    "call_status": "success",
+    "result": {
+      "text": "```json\n{\n  \"name\": \"小岑\",\n  \"age\": 54,\n  \"job\": null\n}\n```",
+      "model_id": "qwen-local",
+      "input_tokens": 126,
+      "output_tokens": 29,
+      "finish_reason": "stop",
+      "ttft_ms": 667.481400014367,
+      "usage_source": "tokenizer",
+      "cold_start": false
+    },
+    "validation": {
+      "raw_json_valid": false,
+      "extracted_json_valid": true,
+      "schema_valid": true,
+      "normalized_json": {
+        "name": "小岑",
+        "age": 54,
+        "job": null
+      },
+      "content_match": false,
+      "error_type": null,
+      "errors": []
+    },
+    "error_type": null,
+    "error_detail": "",
+    "charged_tokens": 155,
+    "charge_source": "tokenizer",
+    "model_snapshot": {
+      "id": "qwen-local",
+      "provider": "local",
+      "model_name": "Qwen2.5-0.5B-Instruct",
+      "path": "models/Qwen2.5-0.5B-Instruct"
+    }
+  },
+  {
+    "id": "2761ca61986f4ae08d4e4ff9a2341aa8",
+    "user_id": 1,
+    "provider": "local",
+    "request": {
+      "model_id": "qwen-local",
+      "prompt": "在周三的虚构访谈中，小陆介绍了自己。小陆26岁，职业：工程师。",
+      "rendered_prompt": "按此 JSON Schema 抽取信息，仅返回 JSON。缺失值用 null。\n{\"type\": \"object\", \"properties\": {\"name\": {\"type\": [\"string\", \"null\"]}, \"age\": {\"type\": [\"integer\", \"null\"]}, \"job\": {\"type\": [\"string\", \"null\"]}}, \"required\": [\"name\", \"age\", \"job\"], \"additionalProperties\": false}\n原文：在周三的虚构访谈中，小陆介绍了自己。小陆26岁，职业：工程师。",
+      "task_type": "extraction",
+      "temperature": 0,
+      "max_new_tokens": 80,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "age": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "job": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "name",
+          "age",
+          "job"
+        ],
+        "additionalProperties": false
+      },
+      "expected_output": {
+        "name": "小陆",
+        "age": 26,
+        "job": "工程师"
+      },
+      "dataset_id": "131bc2a920535fce479a",
+      "case_id": "006",
+      "batch_id": "0205cff7b3c84304964e1ad4de5ae67c",
+      "parent_trace_id": null
+    },
+    "started_at": "2026-12-10T03:26:30.357+00:00",
+    "finished_at": "2026-12-10T03:26:34.238+00:00",
+    "latency_ms": 3881.9094999926165,
+    "rss_before_mb": 2247.02734375,
+    "rss_after_mb": 2248.55078125,
+    "rss_peak_mb": 2257.12890625,
+    "cpu_percent": 387.1,
+    "call_status": "success",
+    "result": {
+      "text": "```json\n{\n  \"name\": \"小陆\",\n  \"age\": 26,\n  \"job\": \"工程师\"\n}\n```",
+      "model_id": "qwen-local",
+      "input_tokens": 137,
+      "output_tokens": 30,
+      "finish_reason": "stop",
+      "ttft_ms": 792.3016999848187,
+      "usage_source": "tokenizer",
+      "cold_start": false
+    },
+    "validation": {
+      "raw_json_valid": false,
+      "extracted_json_valid": true,
+      "schema_valid": true,
+      "normalized_json": {
+        "name": "小陆",
+        "age": 26,
+        "job": "工程师"
+      },
+      "content_match": true,
+      "error_type": null,
+      "errors": []
+    },
+    "error_type": null,
+    "error_detail": "",
+    "charged_tokens": 167,
+    "charge_source": "tokenizer",
+    "model_snapshot": {
+      "id": "qwen-local",
+      "provider": "local",
+      "model_name": "Qwen2.5-0.5B-Instruct",
+      "path": "models/Qwen2.5-0.5B-Instruct"
+    }
+  },
+  {
+    "id": "890c1a0920094e3eb23cf19919ccf0bc",
+    "user_id": 1,
+    "provider": "local",
+    "request": {
+      "model_id": "qwen-local",
+      "prompt": "小舟19岁，是实习生！",
+      "rendered_prompt": "按此 JSON Schema 抽取信息，仅返回 JSON。缺失值用 null。\n{\"type\": \"object\", \"properties\": {\"name\": {\"type\": [\"string\", \"null\"]}, \"age\": {\"type\": [\"integer\", \"null\"]}, \"job\": {\"type\": [\"string\", \"null\"]}}, \"required\": [\"name\", \"age\", \"job\"], \"additionalProperties\": false}\n原文：小舟19岁，是实习生！",
+      "task_type": "extraction",
+      "temperature": 0,
+      "max_new_tokens": 80,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "age": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "job": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "name",
+          "age",
+          "job"
+        ],
+        "additionalProperties": false
+      },
+      "expected_output": {
+        "name": "小舟",
+        "age": 19,
+        "job": "实习生"
+      },
+      "dataset_id": "131bc2a920535fce479a",
+      "case_id": "007",
+      "batch_id": "0205cff7b3c84304964e1ad4de5ae67c",
+      "parent_trace_id": null
+    },
+    "started_at": "2026-12-10T03:26:34.377+00:00",
+    "finished_at": "2026-12-10T03:26:38.144+00:00",
+    "latency_ms": 3768.3790999872144,
+    "rss_before_mb": 2248.52734375,
+    "rss_after_mb": 2248.8046875,
+    "rss_peak_mb": 2254.34375,
+    "cpu_percent": 378.9,
+    "call_status": "success",
+    "result": {
+      "text": "```json\n{\n  \"name\": \"小舟\",\n  \"age\": 19,\n  \"job\": null\n}\n```",
+      "model_id": "qwen-local",
+      "input_tokens": 124,
+      "output_tokens": 29,
+      "finish_reason": "stop",
+      "ttft_ms": 707.4493000109214,
+      "usage_source": "tokenizer",
+      "cold_start": false
+    },
+    "validation": {
+      "raw_json_valid": false,
+      "extracted_json_valid": true,
+      "schema_valid": true,
+      "normalized_json": {
+        "name": "小舟",
+        "age": 19,
+        "job": null
+      },
+      "content_match": false,
+      "error_type": null,
+      "errors": []
+    },
+    "error_type": null,
+    "error_detail": "",
+    "charged_tokens": 153,
+    "charge_source": "tokenizer",
+    "model_snapshot": {
+      "id": "qwen-local",
+      "provider": "local",
+      "model_name": "Qwen2.5-0.5B-Instruct",
+      "path": "models/Qwen2.5-0.5B-Instruct"
+    }
+  },
+  {
+    "id": "406e93eb21414645a8ccbdfc40268a04",
+    "user_id": 1,
+    "provider": "local",
+    "request": {
+      "model_id": "qwen-local",
+      "prompt": "小苗33岁；职业：翻译。",
+      "rendered_prompt": "按此 JSON Schema 抽取信息，仅返回 JSON。缺失值用 null。\n{\"type\": \"object\", \"properties\": {\"name\": {\"type\": [\"string\", \"null\"]}, \"age\": {\"type\": [\"integer\", \"null\"]}, \"job\": {\"type\": [\"string\", \"null\"]}}, \"required\": [\"name\", \"age\", \"job\"], \"additionalProperties\": false}\n原文：小苗33岁；职业：翻译。",
+      "task_type": "extraction",
+      "temperature": 0,
+      "max_new_tokens": 80,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "age": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "job": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "name",
+          "age",
+          "job"
+        ],
+        "additionalProperties": false
+      },
+      "expected_output": {
+        "name": "小苗",
+        "age": 33,
+        "job": "翻译"
+      },
+      "dataset_id": "131bc2a920535fce479a",
+      "case_id": "008",
+      "batch_id": "0205cff7b3c84304964e1ad4de5ae67c",
+      "parent_trace_id": null
+    },
+    "started_at": "2026-12-10T03:26:38.219+00:00",
+    "finished_at": "2026-12-10T03:26:42.174+00:00",
+    "latency_ms": 3954.3071999796666,
+    "rss_before_mb": 2248.78125,
+    "rss_after_mb": 2247.90625,
+    "rss_peak_mb": 2254.34375,
+    "cpu_percent": 389.7,
+    "call_status": "success",
+    "result": {
+      "text": "```json\n{\n  \"name\": \"小苗\",\n  \"age\": 33,\n  \"job\": \"翻译\"\n}\n```",
+      "model_id": "qwen-local",
+      "input_tokens": 125,
+      "output_tokens": 30,
+      "finish_reason": "stop",
+      "ttft_ms": 809.2642000119668,
+      "usage_source": "tokenizer",
+      "cold_start": false
+    },
+    "validation": {
+      "raw_json_valid": false,
+      "extracted_json_valid": true,
+      "schema_valid": true,
+      "normalized_json": {
+        "name": "小苗",
+        "age": 33,
+        "job": "翻译"
+      },
+      "content_match": true,
+      "error_type": null,
+      "errors": []
+    },
+    "error_type": null,
+    "error_detail": "",
+    "charged_tokens": 155,
+    "charge_source": "tokenizer",
+    "model_snapshot": {
+      "id": "qwen-local",
+      "provider": "local",
+      "model_name": "Qwen2.5-0.5B-Instruct",
+      "path": "models/Qwen2.5-0.5B-Instruct"
+    }
+  },
+  {
+    "id": "42ab53d196964dd7bf6aced00ffb7859",
+    "user_id": 1,
+    "provider": "local",
+    "request": {
+      "model_id": "qwen-local",
+      "prompt": "画展的参与者小墨，28岁，是插画师。",
+      "rendered_prompt": "按此 JSON Schema 抽取信息，仅返回 JSON。缺失值用 null。\n{\"type\": \"object\", \"properties\": {\"name\": {\"type\": [\"string\", \"null\"]}, \"age\": {\"type\": [\"integer\", \"null\"]}, \"job\": {\"type\": [\"string\", \"null\"]}}, \"required\": [\"name\", \"age\", \"job\"], \"additionalProperties\": false}\n原文：画展的参与者小墨，28岁，是插画师。",
+      "task_type": "extraction",
+      "temperature": 0,
+      "max_new_tokens": 80,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "age": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "job": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "name",
+          "age",
+          "job"
+        ],
+        "additionalProperties": false
+      },
+      "expected_output": {
+        "name": "小墨",
+        "age": 28,
+        "job": "插画师"
+      },
+      "dataset_id": "131bc2a920535fce479a",
+      "case_id": "009",
+      "batch_id": "0205cff7b3c84304964e1ad4de5ae67c",
+      "parent_trace_id": null
+    },
+    "started_at": "2026-12-10T03:26:42.252+00:00",
+    "finished_at": "2026-12-10T03:26:46.934+00:00",
+    "latency_ms": 4681.984299997566,
+    "rss_before_mb": 2247.8828125,
+    "rss_after_mb": 2247.56640625,
+    "rss_peak_mb": 2255.59765625,
+    "cpu_percent": 308.0,
+    "call_status": "success",
+    "result": {
+      "text": "```json\n{\n  \"name\": \"小墨\",\n  \"age\": 28,\n  \"job\": null\n}\n```",
+      "model_id": "qwen-local",
+      "input_tokens": 131,
+      "output_tokens": 29,
+      "finish_reason": "stop",
+      "ttft_ms": 935.9268000116572,
+      "usage_source": "tokenizer",
+      "cold_start": false
+    },
+    "validation": {
+      "raw_json_valid": false,
+      "extracted_json_valid": true,
+      "schema_valid": true,
+      "normalized_json": {
+        "name": "小墨",
+        "age": 28,
+        "job": null
+      },
+      "content_match": false,
+      "error_type": null,
+      "errors": []
+    },
+    "error_type": null,
+    "error_detail": "",
+    "charged_tokens": 160,
+    "charge_source": "tokenizer",
+    "model_snapshot": {
+      "id": "qwen-local",
+      "provider": "local",
+      "model_name": "Qwen2.5-0.5B-Instruct",
+      "path": "models/Qwen2.5-0.5B-Instruct"
+    }
+  },
+  {
+    "id": "165a650bdbcf43a99aa472aabdf800d8",
+    "user_id": 1,
+    "provider": "local",
+    "request": {
+      "model_id": "qwen-local",
+      "prompt": "登记表只写了小陶。",
+      "rendered_prompt": "按此 JSON Schema 抽取信息，仅返回 JSON。缺失值用 null。\n{\"type\": \"object\", \"properties\": {\"name\": {\"type\": [\"string\", \"null\"]}, \"age\": {\"type\": [\"integer\", \"null\"]}, \"job\": {\"type\": [\"string\", \"null\"]}}, \"required\": [\"name\", \"age\", \"job\"], \"additionalProperties\": false}\n原文：登记表只写了小陶。",
+      "task_type": "extraction",
+      "temperature": 0,
+      "max_new_tokens": 80,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "age": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "job": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "name",
+          "age",
+          "job"
+        ],
+        "additionalProperties": false
+      },
+      "expected_output": {
+        "name": "小陶",
+        "age": null,
+        "job": null
+      },
+      "dataset_id": "131bc2a920535fce479a",
+      "case_id": "010",
+      "batch_id": "0205cff7b3c84304964e1ad4de5ae67c",
+      "parent_trace_id": null
+    },
+    "started_at": "2026-12-10T03:26:47.053+00:00",
+    "finished_at": "2026-12-10T03:26:50.434+00:00",
+    "latency_ms": 3381.2082999793347,
+    "rss_before_mb": 2247.5625,
+    "rss_after_mb": 2248.24609375,
+    "rss_peak_mb": 2253.92578125,
+    "cpu_percent": 364.8,
+    "call_status": "success",
+    "result": {
+      "text": "```json\n{\n  \"name\": null,\n  \"age\": null,\n  \"job\": null\n}\n```",
+      "model_id": "qwen-local",
+      "input_tokens": 122,
+      "output_tokens": 25,
+      "finish_reason": "stop",
+      "ttft_ms": 685.0559999875259,
+      "usage_source": "tokenizer",
+      "cold_start": false
+    },
+    "validation": {
+      "raw_json_valid": false,
+      "extracted_json_valid": true,
+      "schema_valid": true,
+      "normalized_json": {
+        "name": null,
+        "age": null,
+        "job": null
+      },
+      "content_match": false,
+      "error_type": null,
+      "errors": []
+    },
+    "error_type": null,
+    "error_detail": "",
+    "charged_tokens": 147,
+    "charge_source": "tokenizer",
+    "model_snapshot": {
+      "id": "qwen-local",
+      "provider": "local",
+      "model_name": "Qwen2.5-0.5B-Instruct",
+      "path": "models/Qwen2.5-0.5B-Instruct"
+    }
+  },
+  {
+    "id": "bc9288953858413797b97dfae3fa66ed",
+    "user_id": 1,
+    "provider": "local",
+    "request": {
+      "model_id": "qwen-local",
+      "prompt": "小竹41岁，职业：糕点师。",
+      "rendered_prompt": "按此 JSON Schema 抽取信息，仅返回 JSON。缺失值用 null。\n{\"type\": \"object\", \"properties\": {\"name\": {\"type\": [\"string\", \"null\"]}, \"age\": {\"type\": [\"integer\", \"null\"]}, \"job\": {\"type\": [\"string\", \"null\"]}}, \"required\": [\"name\", \"age\", \"job\"], \"additionalProperties\": false}\n原文：小竹41岁，职业：糕点师。",
+      "task_type": "extraction",
+      "temperature": 0,
+      "max_new_tokens": 80,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "age": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "job": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "name",
+          "age",
+          "job"
+        ],
+        "additionalProperties": false
+      },
+      "expected_output": {
+        "name": "小竹",
+        "age": 41,
+        "job": "糕点师"
+      },
+      "dataset_id": "131bc2a920535fce479a",
+      "case_id": "011",
+      "batch_id": "0205cff7b3c84304964e1ad4de5ae67c",
+      "parent_trace_id": null
+    },
+    "started_at": "2026-12-10T03:26:50.517+00:00",
+    "finished_at": "2026-12-10T03:26:54.762+00:00",
+    "latency_ms": 4243.986800021958,
+    "rss_before_mb": 2248.26171875,
+    "rss_after_mb": 2248.328125,
+    "rss_peak_mb": 2254.40625,
+    "cpu_percent": 375.7,
+    "call_status": "success",
+    "result": {
+      "text": "```json\n{\n  \"name\": \"小竹\",\n  \"age\": 41,\n  \"job\": \"糕点师\"\n}\n```",
+      "model_id": "qwen-local",
+      "input_tokens": 127,
+      "output_tokens": 32,
+      "finish_reason": "stop",
+      "ttft_ms": 796.7682000016794,
+      "usage_source": "tokenizer",
+      "cold_start": false
+    },
+    "validation": {
+      "raw_json_valid": false,
+      "extracted_json_valid": true,
+      "schema_valid": true,
+      "normalized_json": {
+        "name": "小竹",
+        "age": 41,
+        "job": "糕点师"
+      },
+      "content_match": true,
+      "error_type": null,
+      "errors": []
+    },
+    "error_type": null,
+    "error_detail": "",
+    "charged_tokens": 159,
+    "charge_source": "tokenizer",
+    "model_snapshot": {
+      "id": "qwen-local",
+      "provider": "local",
+      "model_name": "Qwen2.5-0.5B-Instruct",
+      "path": "models/Qwen2.5-0.5B-Instruct"
+    }
+  },
+  {
+    "id": "8b7a2628b2204198a5b2a28b89ed9a21",
+    "user_id": 1,
+    "provider": "local",
+    "request": {
+      "model_id": "qwen-local",
+      "prompt": "小黎18岁，是学生。",
+      "rendered_prompt": "按此 JSON Schema 抽取信息，仅返回 JSON。缺失值用 null。\n{\"type\": \"object\", \"properties\": {\"name\": {\"type\": [\"string\", \"null\"]}, \"age\": {\"type\": [\"integer\", \"null\"]}, \"job\": {\"type\": [\"string\", \"null\"]}}, \"required\": [\"name\", \"age\", \"job\"], \"additionalProperties\": false}\n原文：小黎18岁，是学生。",
+      "task_type": "extraction",
+      "temperature": 0,
+      "max_new_tokens": 80,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "age": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "job": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "name",
+          "age",
+          "job"
+        ],
+        "additionalProperties": false
+      },
+      "expected_output": {
+        "name": "小黎",
+        "age": 18,
+        "job": "学生"
+      },
+      "dataset_id": "131bc2a920535fce479a",
+      "case_id": "012",
+      "batch_id": "0205cff7b3c84304964e1ad4de5ae67c",
+      "parent_trace_id": null
+    },
+    "started_at": "2026-12-10T03:26:54.835+00:00",
+    "finished_at": "2026-12-10T03:26:59.252+00:00",
+    "latency_ms": 4418.450400000438,
+    "rss_before_mb": 2248.33203125,
+    "rss_after_mb": 2247.984375,
+    "rss_peak_mb": 2254.0859375,
+    "cpu_percent": 347.5,
+    "call_status": "success",
+    "result": {
+      "text": "```json\n{\n  \"name\": \"小黎\",\n  \"age\": 18,\n  \"job\": null\n}\n```",
+      "model_id": "qwen-local",
+      "input_tokens": 124,
+      "output_tokens": 29,
+      "finish_reason": "stop",
+      "ttft_ms": 875.2582999877632,
+      "usage_source": "tokenizer",
+      "cold_start": false
+    },
+    "validation": {
+      "raw_json_valid": false,
+      "extracted_json_valid": true,
+      "schema_valid": true,
+      "normalized_json": {
+        "name": "小黎",
+        "age": 18,
+        "job": null
+      },
+      "content_match": false,
+      "error_type": null,
+      "errors": []
+    },
+    "error_type": null,
+    "error_detail": "",
+    "charged_tokens": 153,
+    "charge_source": "tokenizer",
+    "model_snapshot": {
+      "id": "qwen-local",
+      "provider": "local",
+      "model_name": "Qwen2.5-0.5B-Instruct",
+      "path": "models/Qwen2.5-0.5B-Instruct"
+    }
+  }
+]

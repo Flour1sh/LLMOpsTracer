@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.pyc
+.runtime/
+.tooling/
+build/
+dist/
+*.spec
+models/
+logs/
+.env
+secrets*.json
+config.json
+*.sqlite*
+!datasets/demo.sqlite3
+
+# Local course reports and review artifacts
+docs/*.docx
+docs/CHANGESET.html

@@ -1,0 +1,37 @@
+test_call_and_validation_failure_charged_once (test_core.CoreTests.test_call_and_validation_failure_charged_once) ... ok
+test_cloud_responses (test_core.CoreTests.test_cloud_responses) ... ok
+test_cross_user_and_replay (test_core.CoreTests.test_cross_user_and_replay) ... ok
+test_date_boundary_and_password (test_core.CoreTests.test_date_boundary_and_password) ... ok
+test_schema_cases (test_core.CoreTests.test_schema_cases) ... ok
+test_single_reservation_under_contention (test_core.CoreTests.test_single_reservation_under_contention) ... ok
+test_login_worker_history (test_desktop.DesktopTests.test_login_worker_history) ... .venv\Lib\site-packages\qframelesswindow\titlebar\title_bar_buttons.py:206: DeprecationWarning: Function: 'QDomDocument.setContent(const QByteArray &text, QString *errorMsg, int *errorLine, int *errorColumn)' is marked as deprecated, please check the documentation for more information.
+  self._svgDom.setContent(f.readAll())
+.venv\Lib\site-packages\qfluentwidgets\common\icon.py:196: DeprecationWarning: Function: 'QDomDocument.setContent(const QByteArray &text, QString *errorMsg, int *errorLine, int *errorColumn)' is marked as deprecated, please check the documentation for more information.
+  dom.setContent(f.readAll())
+ok
+test_quota_popup_does_not_invoke_model (test_desktop.DesktopTests.test_quota_popup_does_not_invoke_model) ... .venv\Lib\site-packages\qframelesswindow\titlebar\title_bar_buttons.py:206: DeprecationWarning: Function: 'QDomDocument.setContent(const QByteArray &text, QString *errorMsg, int *errorLine, int *errorColumn)' is marked as deprecated, please check the documentation for more information.
+  self._svgDom.setContent(f.readAll())
+ok
+test_corrupt_configuration_preserved (test_foundation.FoundationTests.test_corrupt_configuration_preserved) ... ok
+test_mock_contract (test_foundation.FoundationTests.test_mock_contract) ... ok
+test_schema_reopens (test_foundation.FoundationTests.test_schema_reopens) ... ok
+test_cross_day_usage_and_unassessed_denominator (test_integration.IntegrationTests.test_cross_day_usage_and_unassessed_denominator) ... ok
+test_csv_preview_and_two_model_batches (test_integration.IntegrationTests.test_csv_preview_and_two_model_batches) ... ok
+test_dataset_to_replay_report_and_backup (test_integration.IntegrationTests.test_dataset_to_replay_report_and_backup) ... ok
+test_failed_restore_preserves_active_store (test_integration.IntegrationTests.test_failed_restore_preserves_active_store) ... ok
+test_rejected_preflight_and_permissions (test_integration.IntegrationTests.test_rejected_preflight_and_permissions) ... ok
+test_restart_retains_state_and_account_disabling (test_integration.IntegrationTests.test_restart_retains_state_and_account_disabling) ... ok
+test_sse_usage_and_missing_fields (test_integration.IntegrationTests.test_sse_usage_and_missing_fields) ... ok
+test_template_crud_and_literal_substitution (test_integration.IntegrationTests.test_template_crud_and_literal_substitution) ... ok
+test_batch_cancel_progress_and_responsiveness (test_worker.WorkerTests.test_batch_cancel_progress_and_responsiveness) ... ok
+test_close_waits_for_running_request (test_worker.WorkerTests.test_close_waits_for_running_request) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 23.135s
+
+OK
+
+[1;33m📢 Tips:[0m QFluentWidgets Pro is now released. Click [1;96mhttps://qfluentwidgets.com/pages/pro[0m to learn more about it.
+
+Qt 批量启动按钮实测 4.8 ms（含 12 个请求快照）
+gc:0: ResourceWarning: gc: 50 uncollectable objects at shutdown; use gc.set_debug(gc.DEBUG_UNCOLLECTABLE) to list them

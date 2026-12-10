@@ -1,0 +1,58 @@
+[
+  {
+    "id": "d8ff6dd78d3445efb8402a90f4cfea85",
+    "user_id": 1,
+    "provider": "local",
+    "request": {
+      "model_id": "qwen-local",
+      "prompt": "虚构课程小组周一整理测试集，周三完成模型对比，周五演示失败重放。",
+      "rendered_prompt": "请概括以下文字的要点。\n虚构课程小组周一整理测试集，周三完成模型对比，周五演示失败重放。",
+      "task_type": "summary",
+      "temperature": 0,
+      "max_new_tokens": 80,
+      "schema": null,
+      "expected_output": null,
+      "dataset_id": null,
+      "case_id": null,
+      "batch_id": null,
+      "parent_trace_id": null
+    },
+    "started_at": "2026-12-10T03:42:10.510+00:00",
+    "finished_at": "2026-12-10T03:42:23.634+00:00",
+    "latency_ms": 13123.916700016707,
+    "rss_before_mb": 37.21484375,
+    "rss_after_mb": 2248.1796875,
+    "rss_peak_mb": 3089.5078125,
+    "cpu_percent": 232.4,
+    "call_status": "success",
+    "result": {
+      "text": "该文描述了一个虚构的课程小组在进行一个名为“模型对比”的项目时的情况。具体来说：\n\n1. **每周安排**：每周有三周的时间用于处理测试集和模型对比。\n\n2. **任务分配**：\n   - 周一：整理测试集\n   - 周二：完成模型对比\n   - 周五：尝试",
+      "model_id": "qwen-local",
+      "input_tokens": 55,
+      "output_tokens": 80,
+      "finish_reason": "length",
+      "ttft_ms": 7431.1224000121,
+      "usage_source": "tokenizer",
+      "cold_start": true
+    },
+    "validation": {
+      "raw_json_valid": null,
+      "extracted_json_valid": null,
+      "schema_valid": null,
+      "normalized_json": null,
+      "content_match": null,
+      "error_type": null,
+      "errors": []
+    },
+    "error_type": null,
+    "error_detail": "",
+    "charged_tokens": 135,
+    "charge_source": "tokenizer",
+    "model_snapshot": {
+      "id": "qwen-local",
+      "provider": "local",
+      "model_name": "Qwen2.5-0.5B-Instruct",
+      "path": "models/Qwen2.5-0.5B-Instruct"
+    }
+  }
+]

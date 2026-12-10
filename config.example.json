@@ -1,0 +1,51 @@
+{
+  "timezone": "Asia/Shanghai",
+  "daily_quota": 32000,
+  "temperature": 0.2,
+  "max_new_tokens": 128,
+  "cloud_concurrency": 2,
+  "log_dir": "logs",
+  "models": [
+    {
+      "id": "mock-demo",
+      "provider": "mock",
+      "model_name": "Mock 离线演示"
+    },
+    {
+      "id": "qwen-local",
+      "provider": "local",
+      "model_name": "Qwen2.5-0.5B-Instruct",
+      "path": "models/Qwen2.5-0.5B-Instruct"
+    },
+    {
+      "id": "deepseek",
+      "provider": "cloud",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "model_name": "deepseek-chat",
+      "key_env": "DEEPSEEK_API_KEY",
+      "timeout": 45,
+      "stream": false,
+      "stream_usage": false
+    },
+    {
+      "id": "qwen-cloud",
+      "provider": "cloud",
+      "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+      "model_name": "qwen-plus",
+      "key_env": "DASHSCOPE_API_KEY",
+      "timeout": 45,
+      "stream": false,
+      "stream_usage": false
+    },
+    {
+      "id": "glm",
+      "provider": "cloud",
+      "endpoint": "https://open.bigmodel.cn/api/paas/v4/chat/completions",
+      "model_name": "glm-4-flash",
+      "key_env": "ZHIPU_API_KEY",
+      "timeout": 45,
+      "stream": false,
+      "stream_usage": false
+    }
+  ]
+}
